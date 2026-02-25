@@ -1,0 +1,4 @@
+/home/awasoft/slambook/ch2/CMakeFiles/helloSLAM.dir
+/home/awasoft/slambook/ch2/CMakeFiles/hello.dir
+/home/awasoft/slambook/ch2/CMakeFiles/edit_cache.dir
+/home/awasoft/slambook/ch2/CMakeFiles/rebuild_cache.dir
